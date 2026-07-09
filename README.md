@@ -1,5 +1,7 @@
 # legitifier 🔍
 
+![Logo](logo-agentic-ai-playground.jpg)
+
 A command-line tool to evaluate the credibility of GitHub repositories — with a focus on projects making inflated or misleading claims, particularly in the AI/ML space.
 
 It checks social signals (star patterns, fork ratios, watcher engagement), repository metadata (account age, commit history), code quality (secrets, documentation, test coverage, API disguise), content (Telegram funnels, LLM analysis), and repository history (dormancy patterns). Each check is a standalone YAML-defined heuristic, making them easy to audit, extend, or disable.
