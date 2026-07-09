@@ -1,6 +1,6 @@
 # legitifier 🔍
 
-![Logo](logo-legitifier.jpg)
+![Logo](logo-legitifier.jpeg)
 
 A command-line tool to evaluate the credibility of GitHub repositories — with a focus on projects making inflated or misleading claims, particularly in the AI/ML space.
 
