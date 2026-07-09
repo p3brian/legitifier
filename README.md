@@ -1,6 +1,6 @@
 # legitifier 🔍
 
-![Logo](logo-agentic-ai-playground.jpg)
+![Logo](logo-legitifier.jpg)
 
 A command-line tool to evaluate the credibility of GitHub repositories — with a focus on projects making inflated or misleading claims, particularly in the AI/ML space.
 
